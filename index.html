@@ -2124,18 +2124,18 @@ const CFG = {
      口径：version / code / apkName / sha256 / date **必须与 version.json 和线上 APK 逐项一致**。
      2026-11-17 8.6.3：version / code / apkSize / sha256 / date 全部按
      04_部署/OTA/pillow-quiz-8.6.5.apk 实算写入（不抄 version.json，避免两边一起错）。 */
-  version : '8.9.0.0',
-  code    : 421,
-  apkName : 'pillow-quiz-8.9.0.0-421.apk',
-  apkLocal: 'https://pillow-quiz-d9g75obbhb6283f31-1428965531.tcloudbaseapp.com/pillow-quiz-8.9.0.0-421.apk',
+  version : '8.9.0.1',
+  code    : 422,
+  apkName : 'pillow-quiz-8.9.0.1-422.apk',
+  apkLocal: 'https://pillow-quiz-d9g75obbhb6283f31-1428965531.tcloudbaseapp.com/pillow-quiz-8.9.0.1-422.apk',
   apkSize : '18.84 MB',
-  sha256  : '5226d82d5ca26111f959184ae6b9f03ab3f5c7974c779e9a40aed465e3eb9321',
-  date    : '2026-12-23',
+  sha256  : '44c03db01d44bbd070d0bb9c40dddb80a6b36844cab10df566fc10fb2a09e2ab',
+  date    : '2026-12-25',
   /* 网页版（App 本体）固定指向 CloudBase —— 它不随官网托管搬家 */
   /* [__pzWebFix] 网页版本体已迁到 /app/ —— 原值指向根路径会让「直接网页使用」刷新官网自身（死循环） */
   web     : 'https://www.pillowquiz.cn/app/',
   /* APK 回退源：万一部署时漏传了安装包，仍能从 CloudBase 取到 */
-  apkFallback : 'https://pillow-quiz-d9g75obbhb6283f31-1428965531.tcloudbaseapp.com/pillow-quiz-8.9.0.0-421.apk',
+  apkFallback : 'https://pillow-quiz-d9g75obbhb6283f31-1428965531.tcloudbaseapp.com/pillow-quiz-8.9.0.1-422.apk',
   pan     : {
     baidu : 'https://pan.baidu.com/s/1H6D3gJdtriz59AI2MNkefA',
     baiduPwd : 'pz80',
